@@ -1,0 +1,674 @@
+[
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative02-s0.png",
+"concept": "a robot DJ with headphones",
+"pid": "creative02",
+"code": "#000"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative07-s1.png",
+"concept": "an octopus playing drums",
+"pid": "creative07",
+"code": "#001"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative08-s0.png",
+"concept": "a happy cactus in a pot",
+"pid": "creative08",
+"code": "#002"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative09-s1.png",
+"concept": "a melting ice cream cone with a face",
+"pid": "creative09",
+"code": "#003"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative16-s1.png",
+"concept": "a fox playing the guitar",
+"pid": "creative16",
+"code": "#004"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative14-s1.png",
+"concept": "a bicycle made of bananas",
+"pid": "creative14",
+"code": "#005"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative22-s0.png",
+"concept": "a tea cup with a storm inside",
+"pid": "creative22",
+"code": "#006"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative01-s0.png",
+"concept": "a cat astronaut floating in space",
+"pid": "creative01",
+"code": "#007"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative11-s1.png",
+"concept": "a wizard cat with a staff",
+"pid": "creative11",
+"code": "#008"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative08-s0.png",
+"concept": "a happy cactus in a pot",
+"pid": "creative08",
+"code": "#009"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative00-s1.png",
+"concept": "a vampire drinking coffee",
+"pid": "creative00",
+"code": "#010"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative21-s1.png",
+"concept": "a bee delivering a letter",
+"pid": "creative21",
+"code": "#011"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative06-s1.png",
+"concept": "a sloth doing yoga",
+"pid": "creative06",
+"code": "#012"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative03-s0.png",
+"concept": "a dragon reading a book",
+"pid": "creative03",
+"code": "#013"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative15-s0.png",
+"concept": "a sleepy moon wearing a nightcap",
+"pid": "creative15",
+"code": "#014"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative20-s1.png",
+"concept": "a cloud raining coffee",
+"pid": "creative20",
+"code": "#015"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative08-s1.png",
+"concept": "a happy cactus in a pot",
+"pid": "creative08",
+"code": "#016"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative18-s1.png",
+"concept": "a snail racing car",
+"pid": "creative18",
+"code": "#017"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative02-s1.png",
+"concept": "a robot DJ with headphones",
+"pid": "creative02",
+"code": "#018"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative03-s0.png",
+"concept": "a dragon reading a book",
+"pid": "creative03",
+"code": "#019"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative03-s1.png",
+"concept": "a dragon reading a book",
+"pid": "creative03",
+"code": "#020"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative22-s1.png",
+"concept": "a tea cup with a storm inside",
+"pid": "creative22",
+"code": "#021"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative10-s1.png",
+"concept": "a penguin surfing a wave",
+"pid": "creative10",
+"code": "#022"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative16-s0.png",
+"concept": "a fox playing the guitar",
+"pid": "creative16",
+"code": "#023"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative15-s1.png",
+"concept": "a sleepy moon wearing a nightcap",
+"pid": "creative15",
+"code": "#024"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative11-s0.png",
+"concept": "a wizard cat with a staff",
+"pid": "creative11",
+"code": "#025"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative07-s0.png",
+"concept": "an octopus playing drums",
+"pid": "creative07",
+"code": "#026"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative10-s0.png",
+"concept": "a penguin surfing a wave",
+"pid": "creative10",
+"code": "#027"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative09-s0.png",
+"concept": "a melting ice cream cone with a face",
+"pid": "creative09",
+"code": "#028"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative10-s1.png",
+"concept": "a penguin surfing a wave",
+"pid": "creative10",
+"code": "#029"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative20-s0.png",
+"concept": "a cloud raining coffee",
+"pid": "creative20",
+"code": "#030"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative06-s0.png",
+"concept": "a sloth doing yoga",
+"pid": "creative06",
+"code": "#031"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative20-s0.png",
+"concept": "a cloud raining coffee",
+"pid": "creative20",
+"code": "#032"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative19-s1.png",
+"concept": "a unicorn eating spaghetti",
+"pid": "creative19",
+"code": "#033"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative12-s0.png",
+"concept": "a tired laptop with a sad face",
+"pid": "creative12",
+"code": "#034"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative18-s0.png",
+"concept": "a snail racing car",
+"pid": "creative18",
+"code": "#035"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative15-s0.png",
+"concept": "a sleepy moon wearing a nightcap",
+"pid": "creative15",
+"code": "#036"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative12-s0.png",
+"concept": "a tired laptop with a sad face",
+"pid": "creative12",
+"code": "#037"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative19-s0.png",
+"concept": "a unicorn eating spaghetti",
+"pid": "creative19",
+"code": "#038"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative11-s0.png",
+"concept": "a wizard cat with a staff",
+"pid": "creative11",
+"code": "#039"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative04-s1.png",
+"concept": "a pineapple wearing sunglasses",
+"pid": "creative04",
+"code": "#040"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative05-s1.png",
+"concept": "a ghost riding a skateboard",
+"pid": "creative05",
+"code": "#041"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative23-s0.png",
+"concept": "a mushroom house with a door",
+"pid": "creative23",
+"code": "#042"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative13-s1.png",
+"concept": "a llama wearing a party hat",
+"pid": "creative13",
+"code": "#043"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative01-s1.png",
+"concept": "a cat astronaut floating in space",
+"pid": "creative01",
+"code": "#044"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative21-s0.png",
+"concept": "a bee delivering a letter",
+"pid": "creative21",
+"code": "#045"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative05-s0.png",
+"concept": "a ghost riding a skateboard",
+"pid": "creative05",
+"code": "#046"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative22-s1.png",
+"concept": "a tea cup with a storm inside",
+"pid": "creative22",
+"code": "#047"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative19-s1.png",
+"concept": "a unicorn eating spaghetti",
+"pid": "creative19",
+"code": "#048"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative13-s0.png",
+"concept": "a llama wearing a party hat",
+"pid": "creative13",
+"code": "#049"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative23-s0.png",
+"concept": "a mushroom house with a door",
+"pid": "creative23",
+"code": "#050"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative04-s0.png",
+"concept": "a pineapple wearing sunglasses",
+"pid": "creative04",
+"code": "#051"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative16-s1.png",
+"concept": "a fox playing the guitar",
+"pid": "creative16",
+"code": "#052"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative23-s1.png",
+"concept": "a mushroom house with a door",
+"pid": "creative23",
+"code": "#053"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative07-s1.png",
+"concept": "an octopus playing drums",
+"pid": "creative07",
+"code": "#054"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative14-s0.png",
+"concept": "a bicycle made of bananas",
+"pid": "creative14",
+"code": "#055"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative13-s1.png",
+"concept": "a llama wearing a party hat",
+"pid": "creative13",
+"code": "#056"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative02-s1.png",
+"concept": "a robot DJ with headphones",
+"pid": "creative02",
+"code": "#057"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative07-s0.png",
+"concept": "an octopus playing drums",
+"pid": "creative07",
+"code": "#058"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative16-s0.png",
+"concept": "a fox playing the guitar",
+"pid": "creative16",
+"code": "#059"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative21-s0.png",
+"concept": "a bee delivering a letter",
+"pid": "creative21",
+"code": "#060"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative17-s1.png",
+"concept": "a burger with wings flying",
+"pid": "creative17",
+"code": "#061"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative02-s0.png",
+"concept": "a robot DJ with headphones",
+"pid": "creative02",
+"code": "#062"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative15-s1.png",
+"concept": "a sleepy moon wearing a nightcap",
+"pid": "creative15",
+"code": "#063"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative01-s0.png",
+"concept": "a cat astronaut floating in space",
+"pid": "creative01",
+"code": "#064"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative05-s1.png",
+"concept": "a ghost riding a skateboard",
+"pid": "creative05",
+"code": "#065"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative01-s1.png",
+"concept": "a cat astronaut floating in space",
+"pid": "creative01",
+"code": "#066"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative12-s1.png",
+"concept": "a tired laptop with a sad face",
+"pid": "creative12",
+"code": "#067"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative08-s1.png",
+"concept": "a happy cactus in a pot",
+"pid": "creative08",
+"code": "#068"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative04-s1.png",
+"concept": "a pineapple wearing sunglasses",
+"pid": "creative04",
+"code": "#069"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative12-s1.png",
+"concept": "a tired laptop with a sad face",
+"pid": "creative12",
+"code": "#070"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative03-s1.png",
+"concept": "a dragon reading a book",
+"pid": "creative03",
+"code": "#071"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative13-s0.png",
+"concept": "a llama wearing a party hat",
+"pid": "creative13",
+"code": "#072"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative21-s1.png",
+"concept": "a bee delivering a letter",
+"pid": "creative21",
+"code": "#073"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative10-s0.png",
+"concept": "a penguin surfing a wave",
+"pid": "creative10",
+"code": "#074"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative19-s0.png",
+"concept": "a unicorn eating spaghetti",
+"pid": "creative19",
+"code": "#075"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative04-s0.png",
+"concept": "a pineapple wearing sunglasses",
+"pid": "creative04",
+"code": "#076"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative20-s1.png",
+"concept": "a cloud raining coffee",
+"pid": "creative20",
+"code": "#077"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative00-s0.png",
+"concept": "a vampire drinking coffee",
+"pid": "creative00",
+"code": "#078"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative11-s1.png",
+"concept": "a wizard cat with a staff",
+"pid": "creative11",
+"code": "#079"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative14-s1.png",
+"concept": "a bicycle made of bananas",
+"pid": "creative14",
+"code": "#080"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative14-s0.png",
+"concept": "a bicycle made of bananas",
+"pid": "creative14",
+"code": "#081"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative05-s0.png",
+"concept": "a ghost riding a skateboard",
+"pid": "creative05",
+"code": "#082"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative17-s0.png",
+"concept": "a burger with wings flying",
+"pid": "creative17",
+"code": "#083"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative17-s1.png",
+"concept": "a burger with wings flying",
+"pid": "creative17",
+"code": "#084"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative06-s1.png",
+"concept": "a sloth doing yoga",
+"pid": "creative06",
+"code": "#085"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative23-s1.png",
+"concept": "a mushroom house with a door",
+"pid": "creative23",
+"code": "#086"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative00-s1.png",
+"concept": "a vampire drinking coffee",
+"pid": "creative00",
+"code": "#087"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative00-s0.png",
+"concept": "a vampire drinking coffee",
+"pid": "creative00",
+"code": "#088"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative09-s0.png",
+"concept": "a melting ice cream cone with a face",
+"pid": "creative09",
+"code": "#089"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative22-s0.png",
+"concept": "a tea cup with a storm inside",
+"pid": "creative22",
+"code": "#090"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative18-s1.png",
+"concept": "a snail racing car",
+"pid": "creative18",
+"code": "#091"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative09-s1.png",
+"concept": "a melting ice cream cone with a face",
+"pid": "creative09",
+"code": "#092"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative18-s0.png",
+"concept": "a snail racing car",
+"pid": "creative18",
+"code": "#093"
+},
+{
+"gen": "A",
+"file": "results/14237/gen-2000/creative17-s0.png",
+"concept": "a burger with wings flying",
+"pid": "creative17",
+"code": "#094"
+},
+{
+"gen": "B",
+"file": "results/14224/gen-base/creative06-s0.png",
+"concept": "a sloth doing yoga",
+"pid": "creative06",
+"code": "#095"
+}
+]
