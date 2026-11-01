@@ -1,6 +1,6 @@
 # Current research state
 
-Updated: 2026-11-01 02:45 — reopened 21:15 for the operator's 10-hour cluster goal: Emojigen (text to OpenMoji via fine-tuned SDXL)
+Updated: 2026-11-01 06:40 — the operator's 10-hour cluster goal (21:15-07:15) ended with Emojigen E1-E2; E3 never submitted
 
 ## Where the project stands
 
@@ -58,8 +58,10 @@ latent mean of white-ground icons (per channel +1.42, +0.15, +1.05, -0.71); shif
 turns grounds white (confirmed on the 4080). **Wave E2 (00:03-01:10, done)**: the same recipe with offset noise
 0.1 / 0.2 / 0.35 (LoRA r32), r32 seed 1, r64 lr 2e-4, full UNet lr 1e-5 and 5e-6 (offset 0.2). Same criteria.
 E2 result: offset 0.35 fixes grounds; blind round 1 (LoRA r32 off 0.35, 2k): both 52% vs baseline 0% (findings
-2026-11-01). **Wave E3 ready, not submitted**: Curiosity ssh gateway "server unreachable" since 01:05; a background
-retry (every 15 min until ~06:35, scratchpad `emojigen/retry_launch2.sh`) submits it when it answers.
+2026-11-01). **Wave E3 not submitted**: the Curiosity ssh gateway answered "server unreachable" from 01:05 to at least 06:35
+(22 probes). Nothing runs on the cluster. To resume: `bash <scratchpad>/emojigen/launch.sh` (inputs already in the transfer
+repo under `emojigen/in/`; arms in `reports/emojigen/2026-11-01/scripts/`). The demo server (`web/emojigen/server.py`,
+port 8792, round-1 LoRA in `/home/dev/.cache/mojidiff/emojigen/models/off35-2k/`) was left running on the 4080.
 
 ## Artifact durability
 

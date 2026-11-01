@@ -4738,5 +4738,8 @@ astronaut, a wizard cat), but it loses some concept knowledge to the style. The 
 though the margin over the baseline is large. Wave E3 (offsets 0.5-1.0, earlier checkpoints, LCM distillation for
 4-step sampling) is ready but unsubmitted: the Curiosity ssh gateway has answered "server unreachable" since 01:05.
 
-**Decision.** Keep retrying the gateway and submit E3 when it answers; the demo (`web/emojigen/`) runs on the 4080
-with the round-1 model.
+**Decision.** The gateway stayed unreachable until the goal's window closed (probes every 10-15 min from 01:05 to
+06:35), so E3 was never submitted and the round-1 model (LoRA r32, offset 0.35, 2k steps) is the result: below
+the declared 60% (52% novel, 48% creative, both against 0% for the baseline). Blind creative grades added at
+04:45. The demo (`web/emojigen/`) runs on the 4080 with that model. E3 (larger offsets, earlier checkpoints, LCM
+distillation for 4-step sampling) is the next step if cluster access returns.
