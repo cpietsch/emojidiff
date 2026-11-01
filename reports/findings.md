@@ -4712,3 +4712,31 @@ preserved even when the shape is. Fine-tuning would need animated OpenMoji-style
 exist, and inference would stay far from the deliverable's latency on an RTX 4080.
 
 **Decision.** No fine-tuning arm. The probe, scripts and sheets are kept; the project stays wrapped up.
+
+## 2026-11-01 — Emojigen: fine-tuned SDXL draws unseen concepts in OpenMoji style (52% vs 0%), short of 60%
+
+**Question.** Operator goal: "10 hours to train a really cool model on the cluster". Can a pretrained image model,
+fine-tuned on the 3,184 OpenMoji training icons, draw concepts it never saw (the 48 validation concepts absent from
+train, plus creative prompts) recognisably and in OpenMoji style? Criteria in state/CURRENT.md before results:
+blind (a) nameable and (b) OpenMoji style on 48 novel concepts x 2 seeds, >= 60% both and >= 20 points above
+style-prompted base SDXL.
+
+**Setup.** SDXL base 1.0, LoRA or full UNet, 1024 px renders, Curiosity B300s (0.58 s per step, 4,000 steps in
+40 min per arm). Waves E1 (8 jobs) and E2 (7 jobs); `reports/emojigen/2026-11-01/`.
+
+**Observation.** E1: every arm drew OpenMoji line work on lavender grounds with shifted colours. Cause: SDXL's
+schedule leaves about 7% of the clean latent at t = 999, and white-ground icons have large latent means, so the
+model learned to read the mean from the noisy input and cannot produce it from zero-mean noise (confirmed by
+shifting the initial noise on the 4080). E2 with offset noise: 0.1-0.2 give white but sparse line art; 0.35 gives
+filled, OpenMoji-like icons. Blind round 1, LoRA r32 offset 0.35 at 2k steps against the baseline: concept 54% vs
+67%, style 94% vs 0%, both **52% vs 0%**. Every arm's 2k checkpoint names more concepts than its 4k one; LoRA scale
+and CFG do not help. RTX 4080: 5.6 s per image (30 steps); a generic LCM-LoRA gives 0.81 s at 4 steps with worse
+shapes; vtracer adds 17-24 ms and about 18 kB per SVG, visually lossless for this flat style.
+
+**Reading.** For the first time in the project a model draws new things in OpenMoji style (moose, dodo, a cat
+astronaut, a wizard cat), but it loses some concept knowledge to the style. The criterion is not met (52 < 60),
+though the margin over the baseline is large. Wave E3 (offsets 0.5-1.0, earlier checkpoints, LCM distillation for
+4-step sampling) is ready but unsubmitted: the Curiosity ssh gateway has answered "server unreachable" since 01:05.
+
+**Decision.** Keep retrying the gateway and submit E3 when it answers; the demo (`web/emojigen/`) runs on the 4080
+with the round-1 model.

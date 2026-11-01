@@ -1,6 +1,6 @@
 # Current research state
 
-Updated: 2026-10-31 21:00 — wrapped up at 17:30; reopened 18:30-19:55 for render-reward RL (stopped by the operator); OmniLottie zero-shot probe 20:30-21:00
+Updated: 2026-11-01 02:45 — reopened 21:15 for the operator's 10-hour cluster goal: Emojigen (text to OpenMoji via fine-tuned SDXL)
 
 ## Where the project stands
 
@@ -41,10 +41,25 @@ The recurring check-in loop was cancelled.
 
 ## Active jobs
 
-None. Render-reward RL (wave R1/R1b, reopened 18:30) was stopped by the operator at 19:55 before any criterion
-could be scored: the supervised controls completed (mean 0.0649 against the parent's 0.0641), the 8 RL runs reached
-steps 250-300 with 64-icon evaluations inside the controls' range and are recorded as cancelled (findings
-2026-10-31). The Curiosity queue is empty; nothing runs locally; the demo server is off.
+**Emojigen wave E1 (Curiosity, submitted 2026-10-31 ~23:10; operator goal: "10 hours to train a really cool
+model on the cluster").** Text-to-OpenMoji: SDXL base 1.0 fine-tuned on the 3,184 primary/train icons (1024 px
+renders, captions "openmoji style emoji: <annotation>[, tags]"), vtracer for SVG. Seven arms on one B300 each
+(LoRA r32/r128/r64-8k, r32 lr 3e-4, r32 seed 1, full UNet lr 1e-5 and 3e-6) plus prompted base SDXL as the
+baseline ("..., flat vector emoji icon, thick black outlines, flat colors, white background"). Scripts and
+prompts: session scratchpad `emojigen/` (to be copied into `reports/emojigen/`).
+Criteria, declared before results: 80 prompts x 2 seeds (48 validation concepts absent from train, 24 creative,
+8 seen). Each image graded blind: (a) a viewer would name the concept, (b) OpenMoji style (flat fills, thick black
+outlines, OpenMoji palette, white ground). Success: best arm's (a and b) rate on the 48 novel concepts >= 60% and
+>= 20 points above the baseline. Selection: best novel (a and b), ties by creative. Secondary: still recognisable
+after vtracer; seconds per image on the RTX 4080. If no arm beats the baseline by 20 points: report and stop.
+E1 result (00:00): every arm draws OpenMoji line work but on lavender/grey grounds with shifted colours (seen
+"grinning face" pink). Cause: SDXL's terminal SNR is non-zero, so the noisiest training inputs leak the large
+latent mean of white-ground icons (per channel +1.42, +0.15, +1.05, -0.71); shifting the initial noise by that mean
+turns grounds white (confirmed on the 4080). **Wave E2 (00:03-01:10, done)**: the same recipe with offset noise
+0.1 / 0.2 / 0.35 (LoRA r32), r32 seed 1, r64 lr 2e-4, full UNet lr 1e-5 and 5e-6 (offset 0.2). Same criteria.
+E2 result: offset 0.35 fixes grounds; blind round 1 (LoRA r32 off 0.35, 2k): both 52% vs baseline 0% (findings
+2026-11-01). **Wave E3 ready, not submitted**: Curiosity ssh gateway "server unreachable" since 01:05; a background
+retry (every 15 min until ~06:35, scratchpad `emojigen/retry_launch2.sh`) submits it when it answers.
 
 ## Artifact durability
 

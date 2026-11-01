@@ -1,0 +1,5 @@
+s1.0-c6                  novel    n= 48 concept_top1=0.65 style_nn=0.875
+s1.0-c9                  novel    n= 48 concept_top1=0.56 style_nn=0.864
+s0.8-c6                  novel    n= 48 concept_top1=0.58 style_nn=0.869
+s0.8-c9                  novel    n= 48 concept_top1=0.71 style_nn=0.854
+s0.65-c7.5               novel    n= 48 concept_top1=0.69 style_nn=0.881

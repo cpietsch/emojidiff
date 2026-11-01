@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emojigen</title>
+<style>
+  :root { --bg: #fafaf7; --fg: #1d1d1b; --muted: #6b6b66; --card: #fff; --line: #e3e2dc; --accent: #1d1d1b; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161615; --fg: #ecebe6; --muted: #9a9993; --card: #20201e; --line: #34332f; --accent: #ecebe6; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.45 system-ui, sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  form { display: flex; gap: 8px; flex-wrap: wrap; }
+  input[type=text] { flex: 1 1 320px; font: inherit; padding: 10px 12px; border: 2px solid var(--line);
+    border-radius: 10px; background: var(--card); color: var(--fg); }
+  button { font: inherit; padding: 10px 18px; border-radius: 10px; border: 2px solid var(--accent);
+    background: var(--accent); color: var(--bg); cursor: pointer; }
+  button:disabled { opacity: .5; cursor: wait; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 20px; }
+  .chip { font-size: 14px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px;
+    background: var(--card); color: var(--fg); cursor: pointer; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .pair figure { margin: 0; }
+  .pair img, .pair .svg { width: 100%; aspect-ratio: 1; border-radius: 8px; background: #fff; display: block; }
+  .pair .svg svg { width: 100%; height: 100%; }
+  figcaption { font-size: 12px; color: var(--muted); text-align: center; margin-top: 2px; }
+  .meta { font-size: 13px; color: var(--muted); margin-top: 8px; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .prompt { font-weight: 600; margin-bottom: 8px; overflow-wrap: anywhere; }
+  a { color: inherit; }
+  .status { color: var(--muted); min-height: 1.4em; margin-top: 8px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Emojigen</h1>
+  <p class="sub">Type anything; a fine-tuned SDXL draws it in OpenMoji style, and vtracer turns it into an SVG.
+    Times are measured on this machine's GPU (<span id="gpu">…</span>, <span id="steps">…</span> steps).</p>
+  <form id="f">
+    <input id="p" type="text" placeholder="a cat astronaut floating in space" autocomplete="off" maxlength="200">
+    <button id="go" type="submit">Draw</button>
+  </form>
+  <div class="chips" id="chips"></div>
+  <div class="status" id="status"></div>
+  <div class="grid" id="grid"></div>
+</main>
+<script>
+const examples = ["a cat astronaut floating in space", "a wizard cat with a staff", "a happy cactus in a pot",
+  "a robot DJ with headphones", "a sloth doing yoga", "a moose", "a dodo", "a penguin surfing a wave",
+  "a tea cup with a storm inside", "a dragon reading a book"];
+const $ = (id) => document.getElementById(id);
+for (const e of examples) {
+  const c = document.createElement("button"); c.type = "button"; c.className = "chip"; c.textContent = e;
+  c.onclick = () => { $("p").value = e; draw(); }; $("chips").appendChild(c);
+}
+fetch("/info").then(r => r.json()).then(i => { $("gpu").textContent = i.gpu; $("steps").textContent = i.steps; });
+let seed = 0, busy = false;
+async function draw() {
+  const prompt = $("p").value.trim() || $("p").placeholder;
+  if (busy) return; busy = true; $("go").disabled = true; $("status").textContent = "drawing…";
+  try {
+    const r = await fetch("/generate", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ prompt, seed: seed++ }) });
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.error || r.status);
+    const card = document.createElement("div"); card.className = "card";
+    const blob = URL.createObjectURL(new Blob([d.svg], { type: "image/svg+xml" }));
+    card.innerHTML = `<div class="prompt"></div><div class="pair">
+      <figure><img alt="generated image"><figcaption>image</figcaption></figure>
+      <figure><div class="svg"></div><figcaption>SVG (${(d.svg_bytes / 1000).toFixed(1)} kB)</figcaption></figure></div>
+      <div class="meta"><span>generate ${d.gen_ms} ms · trace ${d.trace_ms} ms</span><a download="emoji.svg">download SVG</a></div>`;
+    card.querySelector(".prompt").textContent = prompt;
+    card.querySelector("img").src = "data:image/png;base64," + d.png;
+    card.querySelector(".svg").innerHTML = d.svg;
+    card.querySelector("a").href = blob;
+    $("grid").prepend(card); $("status").textContent = "";
+  } catch (e) { $("status").textContent = "error: " + e.message; }
+  busy = false; $("go").disabled = false;
+}
+$("f").onsubmit = (e) => { e.preventDefault(); draw(); };
+</script>
+</body>
+</html>
