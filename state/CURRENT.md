@@ -73,6 +73,9 @@ port 8792, round-1 LoRA in `/home/dev/.cache/mojidiff/emojigen/models/off35-2k/`
 - Checkpoints: the final model, vt-v3-d02-s5 and lfp-v2x on `chrispie/mojidiff-checkpoints` (index
   `reports/checkpoints-hf.json`); every Curiosity run in the private dataset `chrispie/mojidiff-transfer`
   (`results/<job>/`), the doodle fine-tunes' best.pt also under `/home/dev/.cache/mojidiff/runs/`.
+  The 17 runs held only on gpubox-4080 (v9/v10 arms, RL and doodle smokes; best.pt and latest.pt, 3.0 GB) are
+  in the transfer dataset under `local-runs/<run_id>/` (2026-11-26, SHA-256 verified), so losing
+  `/home/dev/.cache` costs only rebuildable caches and raw working material.
   Cluster storage is purged after the hackathon; nothing there is needed.
 - Visual reviews, tracer and doodle evaluations: `reports/visual/`, `reports/doodle/`; raw sheets,
   degraded sets and traces under `/home/dev/.cache/mojidiff/{visual-review-2026-10-31,doodle-eval,quickdraw}/`;
