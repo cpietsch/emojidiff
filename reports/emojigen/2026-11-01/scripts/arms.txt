@@ -1,0 +1,7 @@
+lora-r32-off50|--mode lora --rank 32 --lr 1e-4 --steps 4000 --save-every 1000 --noise-offset 0.5|1000 2000 3000 4000||
+lora-r32-off70|--mode lora --rank 32 --lr 1e-4 --steps 4000 --save-every 1000 --noise-offset 0.7|1000 2000 3000 4000||
+lora-r32-off100|--mode lora --rank 32 --lr 1e-4 --steps 4000 --save-every 1000 --noise-offset 1.0|1000 2000 3000 4000||
+lora-r32-off50-s1|--mode lora --rank 32 --lr 1e-4 --steps 3000 --save-every 1000 --noise-offset 0.5 --seed 1|2000 3000||
+lora-r64-off50|--mode lora --rank 64 --lr 1e-4 --steps 4000 --save-every 1000 --noise-offset 0.5|2000 4000||
+full-lr5e6-off50|--mode full --lr 5e-6 --steps 4000 --save-every 1000 --noise-offset 0.5|1000 2000 3000 4000||
+lcm-off35||1000 3000||--style /home/eai-jdkxz/eai-team11/mojidiff/results/14237/run/lora-02000.safetensors --style-mode lora --rank 64 --lr 1e-4 --steps 3000 --save-every 1000 --noise-offset 0.35

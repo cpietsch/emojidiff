@@ -1,6 +1,6 @@
 # Current research state
 
-Updated: 2026-11-01 06:40 — the operator's 10-hour cluster goal (21:15-07:15) ended with Emojigen E1-E2; E3 never submitted
+Updated: 2026-11-01 — Curiosity access is lost for good (operator); Emojigen ends at E1-E2, round-1 model is the result
 
 ## Where the project stands
 
@@ -41,6 +41,10 @@ The recurring check-in loop was cancelled.
 
 ## Active jobs
 
+None. On 2026-11-01 the operator confirmed Curiosity access is lost for good; E3 will not run there. The
+record of the Emojigen waves follows.
+
+
 **Emojigen wave E1 (Curiosity, submitted 2026-10-31 ~23:10; operator goal: "10 hours to train a really cool
 model on the cluster").** Text-to-OpenMoji: SDXL base 1.0 fine-tuned on the 3,184 primary/train icons (1024 px
 renders, captions "openmoji style emoji: <annotation>[, tags]"), vtracer for SVG. Seven arms on one B300 each
@@ -59,8 +63,8 @@ turns grounds white (confirmed on the 4080). **Wave E2 (00:03-01:10, done)**: th
 0.1 / 0.2 / 0.35 (LoRA r32), r32 seed 1, r64 lr 2e-4, full UNet lr 1e-5 and 5e-6 (offset 0.2). Same criteria.
 E2 result: offset 0.35 fixes grounds; blind round 1 (LoRA r32 off 0.35, 2k): both 52% vs baseline 0% (findings
 2026-11-01). **Wave E3 not submitted**: the Curiosity ssh gateway answered "server unreachable" from 01:05 to at least 06:35
-(22 probes). Nothing runs on the cluster. To resume: `bash <scratchpad>/emojigen/launch.sh` (inputs already in the transfer
-repo under `emojigen/in/`; arms in `reports/emojigen/2026-11-01/scripts/`). The demo server (`web/emojigen/server.py`,
+(22 probes); access was then lost for good. E3's arms stay in `reports/emojigen/2026-11-01/scripts/` and the transfer
+repo `emojigen/in/` for any other GPU host. The demo server (`web/emojigen/server.py`,
 port 8792, round-1 LoRA in `/home/dev/.cache/mojidiff/emojigen/models/off35-2k/`) was left running on the 4080.
 
 ## Artifact durability
@@ -77,8 +81,8 @@ port 8792, round-1 LoRA in `/home/dev/.cache/mojidiff/emojigen/models/off35-2k/`
 
 ## Open items for the operator
 
-- Rotate the Hugging Face token (pasted into the session; stored mode 600 at
-  `~/.cache/huggingface/token` and `~/.config/mojidiff/hf_token` on Curiosity).
+- Rotate the Hugging Face token now: a copy stays at `~/.config/mojidiff/hf_token` on Curiosity, which we can no
+  longer reach to delete (also at `~/.cache/huggingface/token` here).
 - Unanswered demo questions: go/no-go latency thresholds, best of 8 on WebGPU only, ONNX hosting,
   test-icon labels.
 

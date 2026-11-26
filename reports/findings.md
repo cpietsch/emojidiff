@@ -4743,3 +4743,5 @@ though the margin over the baseline is large. Wave E3 (offsets 0.5-1.0, earlier 
 the declared 60% (52% novel, 48% creative, both against 0% for the baseline). Blind creative grades added at
 04:45. The demo (`web/emojigen/`) runs on the 4080 with that model. E3 (larger offsets, earlier checkpoints, LCM
 distillation for 4-step sampling) is the next step if cluster access returns.
+
+**Addendum (2026-11-01, later).** The operator confirmed Curiosity access is lost for good. E3 will not run; Emojigen ends with the round-1 model. Its training scripts and E3 arms were sized for one B300 each (`reports/emojigen/2026-11-01/scripts/`); the 4080 serves the model, training on it was never tried.
