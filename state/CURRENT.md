@@ -50,7 +50,8 @@ model on the cluster").** Text-to-OpenMoji: SDXL base 1.0 fine-tuned on the 3,18
 renders, captions "openmoji style emoji: <annotation>[, tags]"), vtracer for SVG. Seven arms on one B300 each
 (LoRA r32/r128/r64-8k, r32 lr 3e-4, r32 seed 1, full UNet lr 1e-5 and 3e-6) plus prompted base SDXL as the
 baseline ("..., flat vector emoji icon, thick black outlines, flat colors, white background"). Scripts and
-prompts: session scratchpad `emojigen/` (to be copied into `reports/emojigen/`).
+prompts: `reports/emojigen/2026-11-01/`; the session scratchpad (downloaded job results, sheets, smoke tests,
+14 GB) is archived at `/home/dev/.cache/mojidiff/sessions/a6ca9384-scratchpad-2026-11-01/`.
 Criteria, declared before results: 80 prompts x 2 seeds (48 validation concepts absent from train, 24 creative,
 8 seen). Each image graded blind: (a) a viewer would name the concept, (b) OpenMoji style (flat fills, thick black
 outlines, OpenMoji palette, white ground). Success: best arm's (a and b) rate on the 48 novel concepts >= 60% and
